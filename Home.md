@@ -1,4 +1,7 @@
-# How to use scripts :
+# How to use scripts:
+
+Try it first in test infrastructure! I have tested the scripts on mine.
+The responsibility is on your own - Take care !
 
 ## Connect_Vcenter:
 
