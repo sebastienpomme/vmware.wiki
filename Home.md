@@ -7,7 +7,7 @@ The responsibility is on your own - Take care !
 
 The command require some arguments that are mandatory like the Vcenter Name/IP, the username, the password.
 On argument is not mandatory: the log path 
-The first command import the PowerCLI module in Powershell. It could be removed if the script is called from PowerCLI command line.
+The script must be called from PowerCLI command line. From PowerShell, it's necessary to import the Vmware module fisrt or run manually the shortcut for PowerCLI.
 
 Example with log file: .\Connect_Vcenter.ps1 -vcserver 10.10.10.1 -user administrator@vsphere.local -password 'Pa$$w0rdVC01!' -logspath C:\connect_vcenter.txt
 
